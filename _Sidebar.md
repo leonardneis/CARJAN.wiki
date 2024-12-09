@@ -11,8 +11,8 @@
     - [Import and Export](CARJAN-Editor/Menu/Files/Import-and-Export)
     - [Data](CARJAN-Editor/Menu/Files/Data)
   -[Maps](CARJAN-Editor/Menu/Maps)
-    - Map Selection
-    - Side-by-Side Comparison
+    - [Map Selection](CARJAN-Editor/Menu/Maps/Map-Selection)
+    - [Side-by-Side Comparison](CARJAN-Editor/Menu/Maps/Comparison)
   - [Entities](CARJAN-Editor/Menu/Entities)
     - [Pedestrians](CARJAN-Editor/Menu/Entities/Pedestrians)
     - [Vehicles](CARJAN-Editor/Menu/Entities/Vehicles)
