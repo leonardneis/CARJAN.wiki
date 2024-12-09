@@ -106,6 +106,6 @@ Once your environment is set up and the editor is accessible:
 1. Explore the **Canvas and Layout** to familiarize yourself with CARJAN's interface.
 2. Start modeling your first scenario using **Entities**, **Paths**, and **Decision Boxes**.
 
-[Continue to Canvas and Layout →](wiki/Canvas)
+[Continue to the Canvas →](wiki/Canvas)
 
 ---
