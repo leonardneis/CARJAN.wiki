@@ -9,23 +9,10 @@ This page will guide you through the steps required to set up the CARJAN Scenari
 Before setting up CARJAN, ensure that the following prerequisites are met:
 
 #### **System Requirements**
-- **Node.js**: Version **8.6.0** (exactly this version is required).
-- **Python**: Version **3.7.0**.
+- **Node.js**: Version **8.6.0**.
+- **Python**: Version **3.7.0**. 
+- **CARLA Simulator**: Version 0.9.15.
 - A Unix-like terminal (for `.sh` scripts) or a Windows environment (for `.bat` scripts).
-
-#### **Required Dependencies**
-1. Install Python libraries using `pip`. Use the following command:
-   ```bash
-   pip install -r requirements.txt
-   ```
-   Replace `requirements.txt` with the provided file listing the necessary Python dependencies.
-
-2. Install Node.js modules:
-   ```bash
-   npm install
-   ```
-   This will install all the required Node modules for the CARJAN frontend.
-
 ---
 
 ### **2. Installation Steps**
@@ -48,10 +35,9 @@ Before setting up CARJAN, ensure that the following prerequisites are met:
      npm install
      ```
 
-3. **Reference AJAN Tutorials**
-   If you are unfamiliar with setting up AJAN, follow the official **AJAN-Editor Getting Started** tutorial for general setup steps:
-   - [[AJAN Editor Wiki](https://github.com/aantakli/AJAN-editor/wiki)](https://github.com/aantakli/AJAN-editor/wiki)
-   - [[AJAN Service Wiki](https://github.com/aantakli/AJAN-service/wiki)](https://github.com/aantakli/AJAN-service/wiki)
+If you are unfamiliar with setting up AJAN, follow the official **AJAN-Editor Getting Started** tutorial for general setup steps:
+- [AJAN Editor Wiki](https://github.com/aantakli/AJAN-editor/wiki)]
+- [AJAN Service Wiki](https://github.com/aantakli/AJAN-service/wiki)]
 
 ---
 
