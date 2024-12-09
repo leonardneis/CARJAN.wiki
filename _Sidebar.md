@@ -6,8 +6,8 @@
 
 ## CARJAN Editor
 - [Editor Overview](CARJAN-Editor)
-- [Menu](CARJAN-Editor/Menu)
-  - [Files](CARJAN-Editor/Menu/Files)
+- [Menu](Menu)
+  - [Files](Files)
     - [File Selection](CARJAN-Editor/Menu/Files/File-Selection)
     - [Scenario / Repository File](CARJAN-Editor/Menu/Files/File)
     - [File Management](CARJAN-Editor/Menu/Files/File-Management)
