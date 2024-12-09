@@ -11,8 +11,10 @@ Before setting up CARJAN, ensure that the following prerequisites are met:
 #### **System Requirements**
 - **Node.js**: Version **8.6.0**.
 - **Python**: Version **3.7.0**. 
-- **CARLA Simulator**: Version 0.9.15.
+- **CARLA Simulator**: Version [**0.9.15**](https://carla.readthedocs.io/en/0.9.15/start_quickstart/).
+- **AJAN Service**: [Latest](https://github.com/aantakli/AJAN-service)
 - A Unix-like terminal (for `.sh` scripts) or a Windows environment (for `.bat` scripts).
+- Available Ports on 2000, 4200-4204, 5000, 8080, 8090
 ---
 
 ### **2. Installation Steps**
@@ -35,9 +37,11 @@ Before setting up CARJAN, ensure that the following prerequisites are met:
      npm install
      ```
 
-If you are unfamiliar with setting up AJAN, follow the official **AJAN-Editor Getting Started** tutorial for general setup steps:
-- [AJAN Editor Wiki](https://github.com/aantakli/AJAN-editor/wiki)]
-- [AJAN Service Wiki](https://github.com/aantakli/AJAN-service/wiki)]
+If you are unfamiliar with setting up AJAN, follow the official tutorial for general setup steps:
+- [AJAN Editor Wiki](https://github.com/aantakli/AJAN-editor#readme)
+- [AJAN Service Wiki](https://github.com/aantakli/AJAN-service#readme)
+
+It is mandatory that you set up the Triplestore accordingly.
 
 ---
 
@@ -82,6 +86,7 @@ The CARJAN Scenario Editor relies on several services, including the AJAN Servic
 Once the services are running:
 1. **Access the main editor** at:
    - [http://localhost:4200/home](http://localhost:4200/home)
+   - Make sure you have [defined a triple store](https://github.com/aantakli/AJAN-editor?tab=readme-ov-file#interaction-with-ajan-service).
 2. **Access CARJAN directly** at:
    - [http://localhost:4200/editor/services/carjan](http://localhost:4200/editor/services/carjan)
 
@@ -91,11 +96,8 @@ Once the services are running:
 
 #### **Wiki References**
 For detailed instructions and concepts related to AJAN, refer to:
-- [[AJAN Service Wiki](https://github.com/aantakli/AJAN-service/wiki)](https://github.com/aantakli/AJAN-service/wiki) (e.g., for behavior nodes, behavior trees, and triple store setup).
-- [[AJAN Editor Wiki](https://github.com/aantakli/AJAN-editor/wiki)](https://github.com/aantakli/AJAN-editor/wiki) (general AJAN Editor references).
-
-#### **Shell vs Batch Scripts**
-All scripts mentioned are available in both shell (`.sh`) and batch (`.bat`) formats to suit Unix-like and Windows environments. Use the one appropriate for your system.
+- [AJAN Service Wiki](https://github.com/aantakli/AJAN-service/wiki) (e.g., for behavior nodes, behavior trees, and triple store setup).
+- [AJAN Editor Wiki](https://github.com/aantakli/AJAN-editor/wiki) (general AJAN Editor references).
 
 ---
 
@@ -104,8 +106,6 @@ Once your environment is set up and the editor is accessible:
 1. Explore the **Canvas and Layout** to familiarize yourself with CARJAN's interface.
 2. Start modeling your first scenario using **Entities**, **Paths**, and **Decision Boxes**.
 
-[Continue to Canvas and Layout →](wiki/Canvas-and-Layout)
+[Continue to Canvas and Layout →](wiki/Canvas)
 
 ---
-
-Would you like to refine this further or link any additional resources?
