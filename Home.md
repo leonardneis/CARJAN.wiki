@@ -1,6 +1,8 @@
 # CARJAN Scenario Editor
 A powerful, flexible tool for creating and managing complex traffic and pedestrian simulation scenarios within CARLA. 
 
+![CARJAN Editor Overview](https://github.com/user-attachments/assets/898efac1-b7ff-4c0f-815b-c1182cbaa2e4)
+
 Navigate the sections below to explore features and guides.
 
 ## Getting Started
