@@ -2,9 +2,9 @@
 
 The **Files** section in the CARJAN Editor provides tools to manage your scenarios effectively. Whether you're starting fresh, loading an existing scenario, or saving changes, this section offers everything you need to organize and handle your files.
 
+![files](https://github.com/user-attachments/assets/9c3391e4-b92d-44b5-b415-454412aa9ba4) 
 
-| ![files](https://github.com/user-attachments/assets/9c3391e4-b92d-44b5-b415-454412aa9ba4) | The **Files** section allows you to manage your scenarios with ease. Use the always-visible toolbar to select, rename, or save a scenario. Dive into file management options for uploads, downloads, and repository handling. Additionally, create or delete scenarios directly and access global properties for fine-tuning. |
-|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+The **Files** section allows you to manage your scenarios with ease. Use the always-visible toolbar to select, rename, or save a scenario. Dive into file management options for uploads, downloads, and repository handling. Additionally, create or delete scenarios directly and access global properties for fine-tuning.
 
 ---
 
