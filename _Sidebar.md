@@ -5,6 +5,7 @@
 [Getting Started](Getting-Started)
 
 ## CARJAN Editor
+- [Editor Overview](CARJAN-Editor)
 - [Menu](CARJAN-Editor/Menu)
   - [Files](CARJAN-Editor/Menu/Files)
     - [File Selection](CARJAN-Editor/Menu/Files/File-Selection)
