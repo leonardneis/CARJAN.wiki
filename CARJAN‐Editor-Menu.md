@@ -2,6 +2,8 @@
 
 The **Menu** panel in the CARJAN Editor provides access to essential features for scenario modeling.  
 
+![carjan_menu](https://github.com/user-attachments/assets/3e6ed0e0-b117-4e08-80ed-4ce9cc839fc0)
+
 ## Sections in the Menu Panel
 
 - [Files](CARJAN-Editor/Menu/Files): Manage your scenario files.  
