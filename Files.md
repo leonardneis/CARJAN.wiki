@@ -2,7 +2,6 @@
 
 The **Files** section in the CARJAN Editor provides tools to manage your scenarios effectively. Whether you're starting fresh, loading an existing scenario, or saving changes, this section offers everything you need to organize and handle your files.
 
-![files](https://github.com/user-attachments/assets/9c3391e4-b92d-44b5-b415-454412aa9ba4) 
 
 The **Files** section allows you to manage your scenarios with ease. Use the always-visible toolbar to select, rename, or save a scenario. Dive into file management options for uploads, downloads, and repository handling. Additionally, create or delete scenarios directly and access global properties for fine-tuning.
 
@@ -12,17 +11,36 @@ The **Files** section allows you to manage your scenarios with ease. Use the alw
 
 The **Files** section is divided into the following areas:
 
-1. **[Always Visible Toolbar](CARJAN-Editor/Menu/Files/Toolbar):** Quickly select, rename, or save scenarios.  
-2. **[File Management](CARJAN-Editor/Menu/Files/File-Management):** Upload, download, and sync scenarios with GitHub or your local system.  
-3. **[Scenario Management](CARJAN-Editor/Menu/Files/Scenario-Management):** Create new scenarios or delete existing ones.  
-4. **[Scenario Properties](CARJAN-Editor/Menu/Files/Scenario-Properties):** View and adjust global settings for your scenario.  
+---
+
+### **[Always Visible Toolbar](Files-Toolbar)** 
+
+Quickly select, rename, or save scenarios.  
+
+![filestoolbar](https://github.com/user-attachments/assets/1052d659-cd85-41e6-a8b2-daca31dbee6d)
 
 ---
 
-### Features at a Glance
+### **[File Management](File-Management)** 
 
-- **Local File Management:** Download and upload `.trig` files for seamless backup and migration.  
-- **GitHub Integration:** Push and pull scenario repositories with ease by providing your **GitHub Username**, **Repository Name**, and a **GitHub Token**.  
-- **Scenario Customization:** Directly manage the active scenario and access its global properties.  
+Upload, download, and sync scenarios on your local system or even with GitHub.
+
+![filemanagement](https://github.com/user-attachments/assets/8ae5dfe5-78ec-4891-94cd-1c874bc2152c)
+
+---
+
+### **[Scenario Management](Scenario-Management)** 
+
+Create new scenarios or delete existing ones.  
+
+![scenariomanagement](https://github.com/user-attachments/assets/9c18ad4f-b49c-44c1-8122-7d042b56e8ff)
+
+---
+
+### **[Scenario Properties](Scenario-Properties)** 
+
+View and adjust global settings for your scenario.  
+
+![grafik](https://github.com/user-attachments/assets/dcb8d598-828a-414b-b5f2-a76efc18ea1b)
 
 ---
