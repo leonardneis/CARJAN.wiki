@@ -13,7 +13,7 @@ The **Files** section is divided into the following areas:
 
 ---
 
-### **[Always Visible Toolbar](Files-Toolbar)** 
+### **[Always Visible Toolbar](File-Selection)** 
 
 Quickly select, rename, or save scenarios.  
 
